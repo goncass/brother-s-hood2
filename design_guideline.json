@@ -1,0 +1,269 @@
+{
+    "theme": "dark",
+    "design_direction": "Minimalist, editorial Portuguese barbershop with masculine precision, architectural grid layout, generous negative space, crisp rectangular geometry, and zero digital ornamentation (no gradients, no glassmorphism, no 3D, no pill buttons).",
+    "language": "pt-PT",
+    "brand": {
+        "name": "BROTHER'S HOOD",
+        "wordmark": "BROTHER'S HOOD",
+        "tagline": "Barbearia Clássica & Contemporânea",
+        "descriptor": "Cortes de precisão, barba à navalha e o respeito pela tradição no coração da cidade."
+    },
+    "typography": {
+        "font_family_heading": "Inter, sans-serif",
+        "font_family_body": "Inter, sans-serif",
+        "font_import": "@import \"@fontsource-variable/inter\";",
+        "font_rules": {
+            "note": "Per strict user instruction, Inter is used throughout. Hierarchy is created through radical weight contrast (Font Black 900 vs Light 300 / Medium 500), tracking (wide tracking-[0.2em] on overlines, tight tracking-tighter on large headings), uppercase styling on titles and actions, and disciplined architectural spacing.",
+            "headline_tracking": "tracking-tight sm:tracking-tighter",
+            "overline_tracking": "tracking-[0.25em] uppercase text-xs font-semibold",
+            "body_line_height": "leading-relaxed"
+        },
+        "scale_px": {
+            "display": 60,
+            "h1": 48,
+            "h2": 36,
+            "h3": 24,
+            "body": 16,
+            "caption": 14
+        }
+    },
+    "colors": {
+        "palette": {
+            "white": "#FFFFFF",
+            "black": "#111111",
+            "dark_green": "#172F26",
+            "light_gray": "#E8E8E8",
+            "medium_gray": "#888888"
+        },
+        "accent": "#172F26",
+        "on_accent": "#FFFFFF",
+        "surfaces": [
+            {
+                "name": "page",
+                "kind": "solid",
+                "bg": "#111111",
+                "on_bg": "#FFFFFF",
+                "on_bg_muted": "#888888",
+                "roles": {
+                    "border": "#222222",
+                    "link": "#FFFFFF",
+                    "link_hover": "#E8E8E8",
+                    "error": "#E8E8E8",
+                    "success": "#E8E8E8"
+                }
+            },
+            {
+                "name": "panel_dark",
+                "kind": "solid",
+                "bg": "#172F26",
+                "on_bg": "#FFFFFF",
+                "on_bg_muted": "#E8E8E8",
+                "roles": {
+                    "border": "#234437",
+                    "accent_highlight": "#FFFFFF"
+                }
+            },
+            {
+                "name": "panel_card",
+                "kind": "solid",
+                "bg": "#161616",
+                "on_bg": "#FFFFFF",
+                "on_bg_muted": "#888888",
+                "roles": {
+                    "border": "#282828",
+                    "interactive_hover": "#1F1F1F"
+                }
+            },
+            {
+                "name": "panel_light",
+                "kind": "solid",
+                "bg": "#E8E8E8",
+                "on_bg": "#111111",
+                "on_bg_muted": "#888888",
+                "roles": {
+                    "border": "#D0D0D0",
+                    "button_bg": "#111111",
+                    "button_text": "#FFFFFF"
+                }
+            },
+            {
+                "name": "hero",
+                "kind": "image",
+                "contrast_against": "#111111",
+                "guarantee": "scrim: linear-gradient(to right, rgba(17,17,17,0.92) 0%, rgba(17,17,17,0.75) 60%, rgba(17,17,17,0.85) 100%)",
+                "on_bg": "#FFFFFF",
+                "on_bg_muted": "#888888",
+                "roles": {
+                    "tagline": "#E8E8E8",
+                    "button_primary_bg": "#172F26",
+                    "button_primary_text": "#FFFFFF",
+                    "button_secondary_border": "#888888"
+                }
+            },
+            {
+                "name": "header_nav",
+                "kind": "solid",
+                "bg": "#111111",
+                "on_bg": "#FFFFFF",
+                "on_bg_muted": "#888888",
+                "roles": {
+                    "border": "#222222",
+                    "cta_bg": "#172F26",
+                    "cta_text": "#FFFFFF"
+                }
+            },
+            {
+                "name": "table_admin",
+                "kind": "solid",
+                "bg": "#111111",
+                "on_bg": "#FFFFFF",
+                "on_bg_muted": "#888888",
+                "roles": {
+                    "row_border": "#222222",
+                    "row_hover": "#181818",
+                    "badge_active_bg": "#172F26",
+                    "badge_active_text": "#FFFFFF",
+                    "badge_cancelled_bg": "#222222",
+                    "badge_cancelled_text": "#888888"
+                }
+            }
+        ]
+    },
+    "entry_surfaces": {
+        "/": "Hero full-width editorial split with dark monochrome imagery, prominent 'BROTHER'S HOOD' wordmark, direct booking CTA button, and immediate Portuguese service showcase below",
+        "/login": "Minimalist centered high-contrast panel on #111111 background with text wordmark, single email/pass or Clerk container, and back to homepage link",
+        "/admin": "Admin dashboard layout on #111111 with top summary metrics bar, filter tabs (Todos, Hoje, Confirmados, Cancelados), and clear appointment data table with cancel actions"
+    },
+    "visual_enhancers": {
+        "decorations": "Fine 1px solid borders (#222222 and #282828), sharp corners (rounded-none or max rounded-sm / 2px), subtle monochrome grain/texture, crisp technical hairline separators, and vertical architectural gridlines.",
+        "strictly_forbidden": [
+            "No gradients anywhere (no linear-gradient backgrounds, text gradients, or multi-tone buttons)",
+            "No glassmorphism or backdrop-blur with transparency overlays",
+            "No 3D elements, canvas blobs, or WebGL scenes",
+            "No rounded-full pill buttons (strictly use square-ish buttons with rounded-none or rounded-sm)",
+            "No soft fuzzy multi-layer shadows (use flat surfaces with 1px precise border lines)",
+            "No unnecessary nested cards inside cards"
+        ]
+    },
+    "button_and_control_style": {
+        "shape": "rounded-none or rounded-sm (max 2px)",
+        "primary_button": "bg-[#172F26] text-[#FFFFFF] hover:bg-[#1f3f33] border border-[#234437] font-medium tracking-wider uppercase text-xs px-6 py-3.5 transition-colors",
+        "secondary_button": "bg-transparent text-[#FFFFFF] hover:bg-[#161616] border border-[#888888] font-medium tracking-wider uppercase text-xs px-6 py-3.5 transition-colors",
+        "input_style": "bg-[#161616] border border-[#282828] text-[#FFFFFF] placeholder-[#888888] rounded-none focus:border-[#E8E8E8] focus:ring-0 text-sm px-4 py-3"
+    },
+    "homepage_sections": [
+        {
+            "index": 1,
+            "id": "header",
+            "name": "Navegação Principal",
+            "description": "Barra superior fixa com fundo sólido #111111, border-b #222222, logotipo em texto 'BROTHER'S HOOD' com tracking-[0.2em], links de navegação para as secções da página (Serviços, Marcação, Galeria, Equipa, Horário, Contacto) e botão CTA 'Marcar Horário' que faz scroll suave para o formulário de reserva."
+        },
+        {
+            "index": 2,
+            "id": "hero",
+            "name": "Hero / Entrada",
+            "description": "Composição editorial de alto impacto com fotografia preto e branco de barbearia clássica, overlay em scrim escuro, tipografia monumental em Inter, badge de estatuto 'Lisboa · Tradição & Precisão', chamada para ação direta de marcação rápida e horas de atendimento em destaque."
+        },
+        {
+            "index": 3,
+            "id": "services",
+            "name": "Serviços",
+            "description": "Lista arquitetural limpa dos 3 serviços exatos com durações (sem preços conforme especificação): 'Cabelo — 60 min', 'Barba — 30 min', 'Barba + Cabelo — 60 min'. Cada item com linha separadora fina, numeração (01, 02, 03), descrição curta de técnica e botão direto para selecionar e iniciar marcação."
+        },
+        {
+            "index": 4,
+            "id": "booking",
+            "name": "Marcação Online (Online Booking)",
+            "description": "Fluxo intuitivo em etapas (ou painel interativo unificado): 1. Escolha de Serviço (Cabelo / Barba / Barba + Cabelo), 2. Escolha de Barbeiro (Pedro / Ruben / Qualquer Barbeiro), 3. Seleção de Data (Calendário pt-PT), 4. Grade de Horários disponíveis de 30 em 30 min (ex: 09:00, 09:30, 10:00... respeitando o intervalo de almoço), 5. Dados Pessoais (Nome, Telefone português, E-mail, Notas opcionais), 6. Confirmação instantânea com código de reserva e resumo limpo."
+        },
+        {
+            "index": 5,
+            "id": "gallery",
+            "name": "Galeria",
+            "description": "Grelha fotográfica minimalista e assimétrica com fotografias a preto e branco curadas de tesouras, navalhas, detalhes de corte e ambiente de barbearia tradicional."
+        },
+        {
+            "index": 6,
+            "id": "team",
+            "name": "Equipa",
+            "description": "Apresentação elegante e profissional dos barbeiros da casa: Pedro e Ruben (sem biografias inventadas nem especialidades fictícias). Destaque para a mestria e disponibilidade para marcação com botão direto."
+        },
+        {
+            "index": 7,
+            "id": "hours",
+            "name": "Horário de Funcionamento",
+            "description": "Tabela de horários rigorosa e de fácil leitura: Segunda a Sexta: 09:00–13:00 e 15:00–20:00; Sábado: 09:00–16:00; Domingo: Encerrado. Indicador visual dinâmico em tempo real de 'Aberto Agora' ou 'Encerrado' consoante o fuso horário de Lisboa."
+        },
+        {
+            "index": 8,
+            "id": "contact",
+            "name": "Contacto & Localização",
+            "description": "Informações com placeholders elegantes: Morada central em Lisboa, Telefone (+351 ...), E-mail institucional, mapa estilizado escuro e formulário rápido de contacto/dúvidas."
+        },
+        {
+            "index": 9,
+            "id": "footer",
+            "name": "Rodapé",
+            "description": "Rodapé amplo com grande tipografia 'BROTHER'S HOOD', links institucionais, copyright, atalho para acesso administrativo (/admin) e aviso de privacidade."
+        }
+    ],
+    "admin_features": {
+        "route": "/admin",
+        "login_route": "/login",
+        "description": "Painel de gestão de marcações simples e funcional. Permite visualizar lista cronológica de agendamentos, filtrar por barbeiro (Pedro / Ruben) e por data/estado, e cancelar marcações com confirmação imediata. Métricas de resumo (Total de marcações hoje, Confirmadas, Próximos clientes)."
+    },
+    "image_urls": [
+        {
+            "category": "hero",
+            "description": "Barbeiro focado segurando tesoura profissional em iluminação dramática preto e branco",
+            "url": "https://images.unsplash.com/photo-1553521041-d168abd31de3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxiYXJiZXIlMjB0b29scyUyMHNjaXNzb3JzJTIwdmludGFnZXxlbnwwfHx8YmxhY2tfYW5kX3doaXRlfDE3OTcwNzU4OTJ8MA&ixlib=rb-4.1.0&q=85"
+        },
+        {
+            "category": "gallery_1",
+            "description": "Corte de barba à tesoura clássica e pente com detalhe de capa às riscas",
+            "url": "https://images.unsplash.com/photo-1517832606299-7ae9b720a186?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwxfHxiYXJiZXIlMjB0cmltbWluZyUyMGJlYXJkfGVufDB8fHxibGFja19hbmRfd2hpdGV8MTc5NzA3NTg5MXww&ixlib=rb-4.1.0&q=85"
+        },
+        {
+            "category": "gallery_2",
+            "description": "Aplicação de espuma e toalha quente no ritual clássico de barba",
+            "url": "https://images.unsplash.com/photo-1532710093739-9470acff878f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxiYXJiZXIlMjB0cmltbWluZyUyMGJlYXJkfGVufDB8fHxibGFja19hbmRfd2hpdGV8MTc5NzA3NTg5MXww&ixlib=rb-4.1.0&q=85"
+        },
+        {
+            "category": "gallery_3",
+            "description": "Tesoura profissional de aço inoxidável em fundo escuro minimalista",
+            "url": "https://images.unsplash.com/photo-1503792501406-2c40da09e1e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxiYXJiZXIlMjB0b29scyUyMHNjaXNzb3JzJTIwdmludGFnZXxlbnwwfHx8YmxhY2tfYW5kX3doaXRlfDE3OTcwNzU4OTJ8MA&ixlib=rb-4.1.0&q=85"
+        },
+        {
+            "category": "gallery_4",
+            "description": "Ferramentas de precisão alinhadas sobre toalha de barbearia",
+            "url": "https://images.unsplash.com/photo-1549271568-e87e07c5406b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxiYXJiZXIlMjB0b29scyUyMHNjaXNzb3JzJTIwdmludGFnZXxlbnwwfHx8YmxhY2tfYW5kX3doaXRlfDE3OTcwNzU4OTJ8MA&ixlib=rb-4.1.0&q=85"
+        }
+    ],
+    "motion": {
+        "strategy": "Minimal, restrained transitions for interactive feedback only. No excessive floating or parallax.",
+        "hover_transition": "transition-colors duration-150 ease-out",
+        "fade_in": "Subtle opacity entrance on step transitions in booking widget",
+        "accessibility": "Respect prefers-reduced-motion: reduce all animation durations to 0s for users with motion sensitivity"
+    },
+    "accessibility": {
+        "wcag_compliance": "WCAG 2.1 AA / APCA compliant",
+        "contrast_ratios": "All body text #FFFFFF and #E8E8E8 on #111111 exceeds 12:1; muted text #888888 on #111111 exceeds 4.8:1.",
+        "data_testids": "Mandatory on all booking step triggers, service selectors, barber cards, date/time buttons, confirmation dialogs, admin table rows, and cancel action buttons.",
+        "keyboard_navigation": "Visible 2px solid #E8E8E8 focus rings for tab navigation across all interactive buttons and time slots."
+    },
+    "instructions_to_main_agent": [
+        "1. Strict adherence to palette: Use ONLY #FFFFFF, #111111, #172F26, #E8E8E8, #888888. Do not introduce blues, purples, golds, or gradients.",
+        "2. Language & Locale: Write all text in European Portuguese (pt-PT) with correct accents and terminology (e.g., 'Marcação', 'Horário', 'Segunda a Sexta', 'Encerrado', 'Telemóvel'). Format dates and hours using Portuguese conventions (09:00 - 13:00, DD/MM/YYYY).",
+        "3. Services definition: Exactly 3 services without prices: 'Cabelo' (60 min), 'Barba' (30 min), 'Barba + Cabelo' (60 min).",
+        "4. Team definition: Exactly 2 barbers: 'Pedro' and 'Ruben'. Do not invent biographies, ratings, or specialties.",
+        "5. Opening Hours definition: Mon-Fri: 09:00–13:00 & 15:00–20:00; Sat: 09:00–16:00; Sun: Encerrado. Respect these slots in the booking generator.",
+        "6. Complete Booking Flow: Implement a robust, functional booking system with instant feedback, time slot generation respecting lunch break (13:00-15:00), form validation, and stored appointments in backend MongoDB.",
+        "7. Admin Panel: Provide admin appointments view with ability to filter by date/barber and cancel bookings with clear status update.",
+        "8. Testing: Provide data-testid on all interactive buttons, inputs, slots, and confirmation screens."
+    ],
+    "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+        "anti_ai_rules": "Avoid generic SaaS gradients, centered floating blobs, and bubbly pill buttons. Emphasize crisp editorial precision with sharp borders and strong typography.",
+        "spacing": "Generous spacing (py-20 to py-32 for main sections, px-6 to px-12 for containers) with strict max-w-7xl alignment.",
+        "toasts": "Use Sonner for toast notifications on booking completion and admin actions at position bottom-right."
+    }
+}
