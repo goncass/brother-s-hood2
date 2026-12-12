@@ -47,6 +47,11 @@ async def root():
     return {"message": "Brother's Hood API"}
 
 
+@api_router.get("/health")
+async def health_check():
+    return {"status": "ok"}
+
+
 api_router.include_router(booking_routes.router)
 api_router.include_router(admin_routes.router)
 
