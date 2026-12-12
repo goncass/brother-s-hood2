@@ -1,17 +1,12 @@
 import asyncio
 from contextlib import asynccontextmanager, suppress
 from fastapi import FastAPI, APIRouter
-from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 import os
 import logging
 from pathlib import Path
 
-
-ROOT_DIR = Path(__file__).parent
-load_dotenv(ROOT_DIR / ".env")
-
-# MongoDB connection
+# MongoDB connection (loads .env internally)
 from lib.db import client, db, ensure_indexes  # noqa: E402
 
 try:  # launched as `backend.server` (the default)
