@@ -6,8 +6,8 @@ import os
 import logging
 from pathlib import Path
 
-# MongoDB connection (loads .env internally)
-from lib.db import client, db, ensure_indexes  # noqa: E402
+# PostgreSQL connection (loads .env internally)
+from lib.db_sql import client, db, init_db, close_db  # noqa: E402
 
 try:  # launched as `backend.server` (the default)
     from backend.clerk_auth import clerk_router, require_user  # noqa: F401
@@ -20,17 +20,15 @@ from lib.authz import ensure_admin_accounts  # noqa: E402
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    app.state.index_task = asyncio.create_task(
-        ensure_indexes()
-    )  # background: a big index build must not block boot
+    # Initialize database tables
+    await init_db()
     app.state.accounts_task = asyncio.create_task(
         ensure_admin_accounts()
     )  # allowlisted admins get a Clerk account
     yield
-    app.state.index_task.cancel()  # stop a build still running before its client closes
     with suppress(asyncio.CancelledError):
-        await app.state.index_task
-    client.close()
+        await app.state.accounts_task
+    await close_db()
 
 
 app = FastAPI(lifespan=lifespan)

@@ -4,7 +4,7 @@ from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException, Query
 
 from lib.authz import current_member, require_admin
-from lib.db import db
+from lib.db_sql import db
 from lib import schedule as sch
 from models.booking import Appointment, Me
 

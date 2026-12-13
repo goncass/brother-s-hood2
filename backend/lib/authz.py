@@ -11,7 +11,7 @@ from fastapi import Depends, HTTPException
 from starlette.concurrency import run_in_threadpool
 
 from clerk_auth import require_user
-from lib.db import db
+from lib.db_sql import db
 
 logger = logging.getLogger(__name__)
 

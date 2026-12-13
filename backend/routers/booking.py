@@ -1,9 +1,9 @@
 from datetime import datetime, time, timedelta
 
 from fastapi import APIRouter, HTTPException, Query
-from pymongo.errors import BulkWriteError, DuplicateKeyError
+from sqlalchemy.exc import IntegrityError
 
-from lib.db import db
+from lib.db_sql import db
 from lib import schedule as sch
 from models.booking import (
     Appointment,
@@ -92,7 +92,7 @@ async def _reserve(appt_id: str, barber_id: str, day: str, blocks: list[str]) ->
     try:
         await db.slot_locks.insert_many(locks, ordered=True)
         return True
-    except (BulkWriteError, DuplicateKeyError):
+    except IntegrityError:
         await db.slot_locks.delete_many(
             {"appointment_id": appt_id, "barber_id": barber_id}
         )
